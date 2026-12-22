@@ -1,0 +1,24 @@
+{
+  "provider": "gemini",
+  "description": "A person in dark clothing is walking near a gated property entrance at night, next to a parked white vehicle.",
+  "objects": [
+    {
+      "type": "person",
+      "colour": "black",
+      "colour_confidence": 0.95,
+      "make_model": null,
+      "plate": null,
+      "action": "walking",
+      "confidence": 0.98
+    },
+    {
+      "type": "car",
+      "colour": "white",
+      "colour_confidence": 0.98,
+      "make_model": null,
+      "plate": null,
+      "action": "parked",
+      "confidence": 0.95
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "provider": "yolo",
+  "description": "Detected 2 car at main_gate (local YOLO).",
+  "objects": [
+    {
+      "type": "car",
+      "colour": "unknown",
+      "colour_confidence": 0.29,
+      "make_model": null,
+      "plate": null,
+      "action": "parked",
+      "confidence": 0.86
+    },
+    {
+      "type": "car",
+      "colour": "unknown",
+      "colour_confidence": 0.34,
+      "make_model": null,
+      "plate": null,
+      "action": "parked",
+      "confidence": 0.8
+    }
+  ]
+}

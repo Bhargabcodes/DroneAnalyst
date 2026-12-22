@@ -1,0 +1,15 @@
+{
+  "provider": "gemini",
+  "description": "An animal is walking on the driveway in front of a closed property gate at night.",
+  "objects": [
+    {
+      "type": "animal",
+      "colour": "brown",
+      "colour_confidence": 0.7,
+      "make_model": null,
+      "plate": null,
+      "action": "walking",
+      "confidence": 0.9
+    }
+  ]
+}

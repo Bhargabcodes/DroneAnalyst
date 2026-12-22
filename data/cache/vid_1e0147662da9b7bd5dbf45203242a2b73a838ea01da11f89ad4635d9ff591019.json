@@ -1,0 +1,33 @@
+{
+  "provider": "gemini",
+  "description": "A person stands near a closed main gate next to a parked white van, with another white pickup truck visible on the right.",
+  "objects": [
+    {
+      "type": "van",
+      "colour": "white",
+      "colour_confidence": 0.98,
+      "make_model": null,
+      "plate": "9T 261 114",
+      "action": "parked",
+      "confidence": 0.96
+    },
+    {
+      "type": "person",
+      "colour": "dark",
+      "colour_confidence": 0.9,
+      "make_model": null,
+      "plate": null,
+      "action": "standing",
+      "confidence": 0.95
+    },
+    {
+      "type": "truck",
+      "colour": "white",
+      "colour_confidence": 0.98,
+      "make_model": null,
+      "plate": null,
+      "action": "parked",
+      "confidence": 0.92
+    }
+  ]
+}

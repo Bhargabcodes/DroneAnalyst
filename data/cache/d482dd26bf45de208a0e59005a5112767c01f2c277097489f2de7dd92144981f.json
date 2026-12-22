@@ -1,0 +1,20 @@
+[
+  {
+    "type": "van",
+    "colour": "white",
+    "colour_confidence": 0.9,
+    "make_model": null,
+    "plate": null,
+    "action": "parked",
+    "confidence": 0.9
+  },
+  {
+    "type": "van",
+    "colour": "white",
+    "colour_confidence": 0.9,
+    "make_model": null,
+    "plate": null,
+    "action": "parked",
+    "confidence": 0.9
+  }
+]

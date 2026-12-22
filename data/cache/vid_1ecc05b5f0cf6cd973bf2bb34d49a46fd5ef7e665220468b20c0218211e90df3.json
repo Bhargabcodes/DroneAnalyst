@@ -1,0 +1,42 @@
+{
+  "provider": "yolo",
+  "description": "Detected 1 person, 1 car, 1 grey car, 1 grey truck at main_gate (local YOLO).",
+  "objects": [
+    {
+      "type": "person",
+      "colour": "unknown",
+      "colour_confidence": 0.25,
+      "make_model": null,
+      "plate": null,
+      "action": "standing",
+      "confidence": 0.78
+    },
+    {
+      "type": "car",
+      "colour": "unknown",
+      "colour_confidence": 0.29,
+      "make_model": null,
+      "plate": null,
+      "action": "parked",
+      "confidence": 0.91
+    },
+    {
+      "type": "car",
+      "colour": "grey",
+      "colour_confidence": 0.39,
+      "make_model": null,
+      "plate": null,
+      "action": "parked",
+      "confidence": 0.5
+    },
+    {
+      "type": "truck",
+      "colour": "grey",
+      "colour_confidence": 0.38,
+      "make_model": null,
+      "plate": null,
+      "action": "parked",
+      "confidence": 0.38
+    }
+  ]
+}

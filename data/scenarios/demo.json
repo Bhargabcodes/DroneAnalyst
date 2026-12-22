@@ -1,0 +1,79 @@
+{
+  "name": "demo",
+  "approved_entities": [
+    {
+      "id": "approved_truck_1",
+      "type": "truck",
+      "colour": "blue",
+      "colour_confidence": 0.95,
+      "make_model": "Ford F-150",
+      "plate": "OWN123"
+    }
+  ],
+  "frames": [
+    {
+      "frame_id": "d001",
+      "ts": "2026-12-20T00:00:00",
+      "waypoint": "garage",
+      "altitude_m": 30,
+      "lat": 0.0001,
+      "lon": 0.0002,
+      "mode": "patrol",
+      "description": "blue truck OWN123 parked at garage"
+    },
+    {
+      "frame_id": "d002",
+      "ts": "2026-12-20T00:01:00",
+      "waypoint": "main_gate",
+      "altitude_m": 30,
+      "lat": 0.0,
+      "lon": 0.0,
+      "mode": "patrol",
+      "description": "person in dark jacket standing at main gate"
+    },
+    {
+      "frame_id": "d003",
+      "ts": "2026-12-20T00:03:30",
+      "waypoint": "main_gate",
+      "altitude_m": 30,
+      "lat": 0.0,
+      "lon": 0.0,
+      "mode": "patrol",
+      "description": "person in dark jacket still standing at main gate"
+    },
+    {
+      "frame_id": "d004",
+      "ts": "2026-12-20T03:05:00",
+      "waypoint": "garage",
+      "altitude_m": 30,
+      "lat": 0.0001,
+      "lon": 0.0002,
+      "mode": "patrol",
+      "description": "blue truck OWN123 at garage at unusual hour"
+    },
+    {
+      "frame_id": "d005",
+      "ts": "2026-12-20T12:00:00",
+      "waypoint": "perimeter",
+      "altitude_m": 30,
+      "lat": 0.0003,
+      "lon": -0.0001,
+      "mode": "patrol",
+      "description": "two identical white vans parked along perimeter"
+    }
+  ],
+  "follow_ups": {
+    "main_gate": [
+      {
+        "frame_id": "d002_hover",
+        "ts": "2026-12-20T00:01:20",
+        "waypoint": "main_gate",
+        "altitude_m": 12,
+        "lat": 0.0,
+        "lon": 0.0,
+        "mode": "hover",
+        "description": "close hover: person in dark jacket standing beside main gate"
+      }
+    ]
+  }
+}

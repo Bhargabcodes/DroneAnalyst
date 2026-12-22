@@ -1,0 +1,33 @@
+{
+  "provider": "gemini",
+  "description": "A person in dark clothing stands near an open white van parked by a gated entrance, while another white vehicle is partially visible on the right.",
+  "objects": [
+    {
+      "type": "van",
+      "colour": "white",
+      "colour_confidence": 0.99,
+      "make_model": "Citroen",
+      "plate": "31-40-143",
+      "action": "parked",
+      "confidence": 0.98
+    },
+    {
+      "type": "person",
+      "colour": "black",
+      "colour_confidence": 0.95,
+      "make_model": null,
+      "plate": null,
+      "action": "standing",
+      "confidence": 0.95
+    },
+    {
+      "type": "car",
+      "colour": "white",
+      "colour_confidence": 0.99,
+      "make_model": null,
+      "plate": null,
+      "action": "parked",
+      "confidence": 0.95
+    }
+  ]
+}

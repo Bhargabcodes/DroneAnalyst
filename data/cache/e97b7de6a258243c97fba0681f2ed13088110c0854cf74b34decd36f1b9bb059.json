@@ -1,0 +1,11 @@
+[
+  {
+    "type": "truck",
+    "colour": "blue",
+    "colour_confidence": 0.95,
+    "make_model": "Ford F-150",
+    "plate": "OWN123",
+    "action": "parked",
+    "confidence": 0.95
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "type": "person",
+    "colour": "dark",
+    "colour_confidence": 0.8,
+    "make_model": null,
+    "plate": null,
+    "action": "standing",
+    "confidence": 0.9
+  }
+]

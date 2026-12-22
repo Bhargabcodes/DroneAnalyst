@@ -191,21 +191,41 @@ def describe_and_extract_image(
             from google import genai
             from google.genai import types
 
-            client = genai.Client(api_key=active_key)
-            resp = client.models.generate_content(
-                model=active_model,
-                contents=[
-                    f"Waypoint: {waypoint}\nTimestamp: {ts}\nReturn JSON only.",
-                    types.Part.from_bytes(data=img_bytes, mime_type=_mime_for_path(path)),
-                ],
-                config=types.GenerateContentConfig(
-                    system_instruction=VIDEO_VISION_PROMPT,
-                    response_mime_type="application/json",
-                    temperature=0.0,
-                ),
-            )
-            raw = (resp.text or "").strip()
+            client = genai.Client(api_key=active_key, http_options=types.HttpOptions(timeout=20000))
+            candidates = [active_model]
+            for fb in ("gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-3.5-flash-lite"):
+                if fb not in candidates:
+                    candidates.append(fb)
+
+            last_exc: Exception | None = None
+            raw = ""
+            for candidate_model in candidates:
+                try:
+                    resp = client.models.generate_content(
+                        model=candidate_model,
+                        contents=[
+                            f"Waypoint: {waypoint}\nTimestamp: {ts}\nReturn JSON only.",
+                            types.Part.from_bytes(data=img_bytes, mime_type=_mime_for_path(path)),
+                        ],
+                        config=types.GenerateContentConfig(
+                            system_instruction=VIDEO_VISION_PROMPT,
+                            response_mime_type="application/json",
+                            temperature=0.0,
+                        ),
+                    )
+                    raw = (resp.text or "").strip()
+                    if raw:
+                        break
+                except Exception as exc:
+                    last_exc = exc
+                    msg = str(exc)
+                    if "503" in msg or "429" in msg or "UNAVAILABLE" in msg or "RESOURCE_EXHAUSTED" in msg:
+                        continue
+                    raise
+
             if not raw:
+                if last_exc is not None:
+                    raise last_exc
                 raise ExtractorError("Model returned an empty response.")
             parsed = json.loads(raw)
             if not isinstance(parsed, dict):
